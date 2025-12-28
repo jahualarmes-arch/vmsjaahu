@@ -1,0 +1,21 @@
+{
+  "p2pPort": 37777,
+  "httpPort": 8080,
+  "maxWindows": 8,
+  "defaultLayout": 4,
+  "streamQuality": {
+    "bitrate": 500,
+    "fps": 25
+  },
+  "ai": {
+    "motionDetection": true,
+    "personDetection": false,
+    "vehicleDetection": false,
+    "faceRecognition": false
+  },
+  "recording": {
+    "enabled": false,
+    "path": "./recordings",
+    "maxDays": 30
+  }
+}

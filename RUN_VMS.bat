@@ -1,0 +1,3 @@
+@echo off
+echo Iniciando Intelbras VMS Pro...
+call npm start
